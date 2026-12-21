@@ -32,13 +32,21 @@ A chatbot primarily focuses on conversations.
 An AI agent can make decisions, select tools and
 perform actions to achieve a goal.
 
-## 4. Real-World Application
+## 4. Real-World Applications
 
-I worked on a Student Performance Predictor project
-using Machine Learning.
+### Student Performance Predictor
+I worked on a Machine Learning project that uses
+attendance and study hours to predict academic
+outcomes such as Pass, Fail or At Risk.
 
-The model uses student-related parameters to predict
-academic outcomes such as Pass, Fail or At Risk.
+### ASL Sign Language Recognition
+I worked on a Deep Learning project to recognize
+American Sign Language (ASL) hand gestures.
+
+I used CNN and MobileNetV2 with TensorFlow and
+Keras to classify hand gestures. I also used
+OpenCV and MediaPipe for hand detection and
+image processing.
 
 ## 5. Hallucination Check
 
