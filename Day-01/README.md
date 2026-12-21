@@ -62,7 +62,7 @@ AI should acknowledge uncertainty instead of
 generating incorrect information confidently.
 
 Result:
-The chatbot did not hallucinate in this test.
+The chatbot acknowledged that it could not verify the exact birthday and did not give an unsupported date in this test.
 
 ## 6. Chatbot Response Comparison
 
