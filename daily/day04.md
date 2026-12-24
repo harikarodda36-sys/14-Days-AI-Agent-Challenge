@@ -13,6 +13,9 @@ A workflow follows predefined steps, while an agent can decide which steps or to
 - explain_chain: Explains a topic at a selected learning level.
 - study_chain: Converts an explanation into three revision points.
 
+## Chain Structure
+Prompt → LLM → StrOutputParser
+
 ## Topics tested
 - Tokens
 - Temperature
