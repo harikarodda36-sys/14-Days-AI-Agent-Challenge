@@ -72,4 +72,12 @@ This taught me that:
 
 I learned that structured output makes LLM responses easier to validate and integrate into applications. However, structural correctness and factual correctness are different.
 
+## Screenshots
+
+![Flashcards](../screenshots/day05-flashcards.png)
+
+![Quiz Questions](../screenshots/day05-quiz-questions.png)
+
+![Quiz Result](../screenshots/day05-quiz-result.png)
+
 **Day 5 – Completed!**
