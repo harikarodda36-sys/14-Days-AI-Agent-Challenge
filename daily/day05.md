@@ -74,7 +74,7 @@ I learned that structured output makes LLM responses easier to validate and inte
 
 ## Screenshots
 
-![Flashcards](../screenshots/day05-flashcards.png)
+![Flashcards](../screenshots/day05-flashcards.png.png)
 
 ![Quiz Questions](../screenshots/day05-quiz-questions.png)
 
