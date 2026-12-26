@@ -6,7 +6,7 @@ from langchain_core.messages import (
 )
 
 from studybuddy.llm import get_llm
-from studybuddy.memory import message_based_trim
+from studybuddy.memory import token_based_trim
 
 
 SYSTEM_PROMPT = """
@@ -28,8 +28,8 @@ def chat(history, user_text):
     # Add the user's latest message.
     history.append(HumanMessage(content=user_text))
 
-    # Keep the system message and the last four messages.
-    history = message_based_trim(history, max_messages=4)
+    # Keep the system message and recent messages within 500 tokens.
+    history = token_based_trim(history, max_tokens=500)
 
     # Generate response using the conversation history.
     llm = get_llm()

@@ -16,7 +16,7 @@ def message_based_trim(history, max_messages=4):
     return [system_message] + recent_messages
 
 
-def token_based_trim(history, max_tokens=2000):
+def token_based_trim(history, max_tokens=500):
     """Keep the system message and recent messages within a token budget."""
 
     if not history:
